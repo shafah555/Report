@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>Report App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>بِسْمِ ٱللّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</h1>
+    <div class="calendar-controls">
+      <button id="prevMonth">◀</button>
+      <h2 id="monthYear"></h2>
+      <button id="nextMonth">▶</button>
+    </div>
+    <div class="calendar" id="calendar"></div>
+
+    
+      <div><h3> আর যারা তাদের রবের সন্তুষ্টি লাভের জন্য ধৈর্য ধারণ করে এবং সালাত কায়েম করে, আর আমরা তাদেরকে যে জীবনোপকরণ দিয়েছি তা থেকে গোপনে ও প্রকাশ্যে ব্যয় করে এবং ভাল কাজের দ্বারা মন্দ কাজকে প্রতিহত করে, তাদের জন্যই রয়েছে আখেরাতের শুভ পরিণাম।(১৩: ২২)</h3>
+      
+      </div><div class="summary-controls">
+      <h4>📊 সারাংশ রিপোর্ট</h4>
+      <label>শুরুর তারিখ:</label>
+      <input type="date" id="startDate">
+      <label>শেষ তারিখ:</label>
+      <input type="date" id="endDate">
+      <button id="showSummary">রিপোর্ট দেখুন</button>
+    </div>
+
+    <div id="summaryResult"></div>
+  </div>
+
+  <!-- Modal -->
+  <div id="entryModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal" class="close">&times;</span>
+      <h3 id="modalDate"></h3>
+      <form id="entryForm">
+        <label>কোরআন পড়া:</label>
+        <input type="text" id="quran" />
+
+        <label>হাদিস পড়া:</label>
+        <input type="text" id="hadith" />
+
+        <label>ইসলামী সাহিত্য পড়া:</label>
+        <input type="text" id="literature" />
+
+        <label>নামাজ:</label>
+        <input type="text" id="namaz" />
+
+        <label>Your Academic Study :</label>
+        <input type="text" id="fajr" />
+
+        <label>বান্ধবীর সাথে আলাপ:</label>
+        <input type="text" id="friend" />
+
+        <label> সংগঠনের কাজ:</label>
+        <input type="text" id="student" />
+
+        <label>নিজের আত্মসমালোচনা :</label>
+        <input type="text" id="self" />
+
+        <button type="submit">সংরক্ষণ করুন</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
